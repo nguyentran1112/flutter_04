@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "326157502012",
+    "firebase_url": "https://farmer-f341b-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "farmer-f341b",
+    "storage_bucket": "farmer-f341b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:326157502012:android:a13f0d7fc06a8167d2a539",
+        "android_client_info": {
+          "package_name": "com.example.famer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBc9WRy4NpgdCySaS0RT8mhD1sOeqNxWrk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
